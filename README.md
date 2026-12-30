@@ -1,5 +1,5 @@
 # AdoptGate
-Should we depend on this? Paste an npm package or GitHub repo — an agent routes each subtask (code health, vulnerabilities, adoption, reputation, legal entity) to the best service via Produck search/execute and returns an Adopt / Watch / Avoid verdict with a visible routing trace and live evidence.
+Should we depend on this? Paste an npm package or GitHub repo — an agent discovers and executes GitHub code-health and OSV vulnerability checks via Produck search/execute, adds npm adoption, Hacker News reputation and GLEIF legal-entity evidence direct, and returns an Adopt / Watch / Avoid verdict with a visible routing trace (each step labelled with how it actually ran) and live evidence. OSV is checked against the latest published version; unknown packages return Not found, never a verdict; GLEIF name matches are shown unscored because affiliation is unverified.
 Built for Produck Quackathon (theme: give your agents the best services for any task).
 ## Run
 npm install && npm run dev

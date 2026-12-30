@@ -1,7 +1,7 @@
 # TASKS
 [x] Probe Produck key/transport
-[ ] Core analyze API + scoring + tests
-[ ] UI trace/verdict/compare samples
-[ ] Deploy personal Vercel, repo pintu544 metadata
-[ ] Pintu: Produck API key -> Doppler -> redeploy verify search/execute live
+[x] Core analyze API + scoring + tests
+[x] UI trace/verdict/sample chips (prisma/lodash/request/@prisma/client)
+[x] Deploy personal Vercel (adoptgate.vercel.app), repo pintu544 metadata
+[x] Produck API key live on Vercel; search + OSV execute verified 30 Dec (GitHub execute may 403 -> labelled direct fallback)
 [ ] Demo video own voice <3min, submit go

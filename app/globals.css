@@ -1,0 +1,15 @@
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;background:#0b100e;color:#e8f0ea}
+main{max-width:1100px;margin:auto;padding:28px 20px 48px}header{display:flex;gap:14px;align-items:center;color:#7ee2a8}header h1{margin:0;color:#fff}header p{margin:2px 0;color:#9db3a5}
+.hero{padding:56px 0 32px}.hero h2{font-size:clamp(36px,6vw,64px);line-height:1.02;margin:0 0 16px;letter-spacing:-.03em}.hero>p{max-width:680px;color:#b7c8bc;font-size:18px;line-height:1.55}
+form{display:flex;gap:10px;align-items:center;background:#141d17;border:1px solid #2a3a2f;border-radius:14px;padding:8px 8px 8px 16px;max-width:680px;margin-top:26px}
+input{flex:1;background:none;border:0;color:#fff;font-size:17px;outline:none;font-family:ui-monospace,monospace}
+button{background:#22c55e;color:#04120a;border:0;border-radius:10px;padding:12px 18px;font-weight:700;display:flex;gap:8px;align-items:center;cursor:pointer}button:disabled{opacity:.6}
+.chips{display:flex;gap:8px;margin-top:14px}.chips button{background:#18231b;color:#cfe5d5;border:1px solid #2a3a2f;padding:8px 14px;font-family:ui-monospace,monospace}
+.spin{animation:s 1s linear infinite}@keyframes s{to{transform:rotate(360deg)}}.err{color:#fca5a5}
+.grid{display:grid;grid-template-columns:1fr 1.2fr;gap:18px;margin-top:20px}@media(max-width:760px){.grid{grid-template-columns:1fr}}
+article{background:#121a14;border:1px solid #26362b;border-radius:18px;padding:24px}.score{font-size:64px;font-weight:800}.score span{font-size:20px;color:#8aa392}
+.verdict.adopt{border-color:#22c55e}.verdict.watch{border-color:#eab308}.verdict.avoid{border-color:#ef4444}.mono{font-family:ui-monospace,monospace;color:#7ee2a8}.via{color:#eab308;font-size:13px}
+.links{display:flex;gap:14px}.links a,.hn a{color:#7ee2a8}.hn a{display:block;margin:6px 0}
+.step{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid #223028}.step p{margin:4px 0;color:#a9bdae}.step em{color:#7ee2a8;font-style:normal}
+.dot{width:10px;height:10px;border-radius:50%;margin-top:6px;background:#22c55e;flex:none}.dot.error{background:#ef4444}.dot.fallback{background:#eab308}
+footer{color:#7d927f;margin-top:36px;font-size:14px}
